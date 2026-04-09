@@ -1,0 +1,11 @@
+﻿using EFProject.Models;
+using System;
+using System.Collections.Generic;
+using System.Text;
+
+namespace EFProject.Repositories.Interfaces
+{
+    public interface IStudentRepository : IBaseRepository<Student>
+    {
+    }
+}
